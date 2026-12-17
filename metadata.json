@@ -1,0 +1,6 @@
+{
+  "name": "Laboratorios Veralis",
+  "description": "Compañía farmacéutica europea dedicada a la investigación clínica, terapias biológicas y fabricación estéril bajo normativa EU-GMP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
